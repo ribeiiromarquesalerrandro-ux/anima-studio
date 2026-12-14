@@ -1,0 +1,12 @@
+{
+  "format": "anima/1",
+  "file": "demo.webm",
+  "size": 0,
+  "start": "1",
+  "end": "3",
+  "onset": "1",
+  "off": "2",
+  "zone": ".8",
+  "gain": "42",
+  "line": "ÓRBITA"
+}

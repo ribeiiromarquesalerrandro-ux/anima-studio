@@ -1,0 +1,6 @@
+*.mp4
+*.webm
+!demo.webm
+__pycache__/
+.env
+.DS_Store
